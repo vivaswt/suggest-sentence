@@ -16,7 +16,7 @@ Future<JSONString> _fetchSentencesFromGemini(
   List<String> subWords,
 ) async {
   const String url =
-      'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent';
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent';
 
   final Map<String, String> headers = {
     'x-goog-api-key': Platform.environment['GEMINI_API_KEY'] ?? '',
